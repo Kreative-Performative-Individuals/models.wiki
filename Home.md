@@ -2,5 +2,6 @@ This guide is designed to help developers and contributors understand all the AI
 
 ## Index
 
+- [Introduction to Git (and GitHub)](https://github.com/Kreative-Performative-Individuals/models/wiki/Introduction-to-Git-(and-GitHub))
 - [Git Support](https://github.com/Kreative-Performative-Individuals/models/wiki/Git-Support)
 - [Product Schema](https://github.com/Kreative-Performative-Individuals/models/wiki/Product-Schema)
