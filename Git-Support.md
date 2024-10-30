@@ -6,7 +6,7 @@ We have 2 primary branches:
 
 At each sprint, the dev branch is merged in main and a new release of the application is created: e.g. when there are enough features or when a milestone ends.
 To add new features to the project, create a new branch from dev and then add the new code in such newly created branch.
-Once a feature is completed, a pull request must be created from your newly created feature branch to the dev branch. This request will allow other people to see your changes, and request suggestion for you to fix in gitlab through comments.
+Once a feature is completed, a pull request must be created from your newly created feature branch to the dev branch. This request will allow other people to see your changes, and request suggestion for you to fix in GitHub through comments.
 The easiest way to handle branches, merges, rebases is using the GUI for git in your IDE. PyCharm recommended and just ask us for further practical explanations :D.
 
 
@@ -31,7 +31,7 @@ The general structure of a commit is the following
 
 `Commit Body` provides the reason of your changes and further technical details of how it was made. Provide a meaningful message of what you accomplished in commits.
 
-Example: if you added a new feature in the project as model serialization in .pth format, your message will be like __"enabled model serialization in .pth format"__ and not something like __"modified RAG.py"__. Commits with message of the kind `fixes`, `added`, `some-stuff` will NOT be tolerated.
+Example: if you added a new feature in the project as a basic KPI calculation, your message will be like __"added basic KPI calculation in the KPI Calculation Engine"__ and not something like __"modified kpi_calculation_engine.py"__. Commits with message of the kind `fixes`, `added`, `some-stuff` will NOT be tolerated.
 
 The co-autorship has to be included only in case some code has been shared by multiple developers but committed and pushed only by one of them. If not the case, just ignore it.
 
@@ -47,7 +47,7 @@ Each issue will have some sub tasks that represent units of work to complete the
 
 Every `feat/xxx` branch must be merged in `dev` with a pull request.
 
-For every ready pull request there will be a code review, code will be reviewed and suggestions on how improve implementation may be issued. Once all the review suggestions are fixed, you will be allowed to merge your branch.
+For every ready pull request there will be a code review: code will be reviewed, and suggestions on how to improve the implementation may be issued. Once all the review suggestions are fixed, you will be allowed to merge your branch.
 Create a merge request even if your code is not ready, in order to let reviewers see it.
 
 To mark your merge request as not ready, its title must start with `Draft:` .
