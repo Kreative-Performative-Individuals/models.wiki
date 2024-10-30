@@ -42,18 +42,33 @@ Each issue will have some sub tasks that represent units of work to complete the
 
 *To mark a task as complete you just need to click on it and change its status to closed!*
 
+
+## Code Owners
+
+Each repository has a `CODEOWNERS` file in the `.github/` folder. This file lists the "code owners" of files in the repository. Code owners are people that are required to do a code review in a pull request when such pull request modifies files assigned to them (see later).
+
+*The file is formatted in a way that resembles a .gitignore.* 
+
+The code owner dynamic is there to
+- Avoid self-approval of pull requests, and enforce the reviewing of the code before merging
+- Simulate the dynamic of Responsible and Accountable of the RACI matrices
+
+### Editing the `CODEOWNERS` file
+**DRAFT:** The file can be edited by the admins, since they are free to commit & push, or by the users themselves by opening a pull request to merge the changes made to the CODEOWNERS file in the `dev` branch. Such pull request has to be approved by the code owners, therefore modifications have to be agreed upon.
+
+
 ## Pull Requests
 
 
 Every `feat/xxx` branch must be merged in `dev` with a pull request.
 
-For every ready pull request there will be a code review: code will be reviewed, and suggestions on how to improve the implementation may be issued. Once all the review suggestions are fixed, you will be allowed to merge your branch.
+For every ready pull request there will be a code review. code will be reviewed, and suggestions on how to improve the implementation may be issued by them. It's the pull request reviewers Once all the review suggestions are fixed, you will be allowed to merge your branch.
 Create a merge request even if your code is not ready, in order to let reviewers see it.
 
 To mark your merge request as not ready, its title must start with `Draft:` .
-By default the merge request will have as __title__ and __description__ the information of the last commit, *please change* it: put a meaningful title, a description if needed.
+By default the pull request will have as __title__ and __description__ the information of the last commit, *please change* it: put a meaningful title, a description if needed.
 
-In the description, add the line `Closes #id`, where id is the issue number that you are implementing: if you type the `#` character, GitHub will give you suggestions. This way, when your merge request is merged, your issue will be *automatically closed*.
+In the description, add the line `Closes #id`, where id is the issue number that you are implementing: if you type the `#` character, GitHub will give you suggestions. This way, when your pull request is merged, your issue will be *automatically closed*.
 After creating the PR, even if the CI pipeline of actions succeeds you must not merge without having at least 2 reviews of your branch, hence **your code must be approved**.
 
 ## Very Important
