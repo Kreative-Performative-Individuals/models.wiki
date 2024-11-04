@@ -45,31 +45,43 @@ Each issue will have some sub tasks that represent units of work to complete the
 
 ## Code Owners
 
-Each repository has a `CODEOWNERS` file in the `.github/` folder. This file lists the "code owners" of files in the repository. Code owners are people that are required to do a code review in a pull request when such pull request modifies files assigned to them (see later).
+Each repository has a `CODEOWNERS` file in the `.github/` folder. This file lists the "code owners" of files or directory in the repository, in a way that resembles a `.gitignore` file. Code owners are people that are required to do a code review in a pull request when such pull request modifies files assigned to them. Also entire teams can be code owners.
 
-*The file is formatted in a way that resembles a .gitignore.* 
+More details on code owners can be found in the [documentation page](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners).
 
 The code owner dynamic is there to
 - Avoid self-approval of pull requests, and enforce the reviewing of the code before merging
 - Simulate the dynamic of Responsible and Accountable of the RACI matrices
 
 ### Editing the `CODEOWNERS` file
-**DRAFT:** The file can be edited by the admins, since they are free to commit & push, or by the users themselves by opening a pull request to merge the changes made to the CODEOWNERS file in the `dev` branch. Such pull request has to be approved by the code owners, therefore modifications have to be agreed upon.
+People are encouraged to edit the `CODEOWNERS` file to embed the structure of the organization and the responsibility of each of its member into the structure of the repository. 
 
+The file can be edited by the admins, since they are free to commit & push, or by the users themselves by opening a pull request to merge the changes made to the CODEOWNERS file in the `dev` branch. 
+
+Editing the `CODEOWNERS` file follows the same logic as editing any other file, i.e. the owner of the file, or of the `.github` folder, will be automatically added as reviewer and must approve the merge (the priority depends on the order, and follows the rules of the `CODEOWNERS` file). If there's no such owner, the default owner of the repository will be added.
+
+Therefore, modifications are subject to approval, and have to be agreed upon
 
 ## Pull Requests
 
 
 Every `feat/xxx` branch must be merged in `dev` with a pull request.
 
-For every ready pull request there will be a code review. code will be reviewed, and suggestions on how to improve the implementation may be issued by them. It's the pull request reviewers Once all the review suggestions are fixed, you will be allowed to merge your branch.
-Create a merge request even if your code is not ready, in order to let reviewers see it.
+For every ready pull request there will be a code review. Code will be reviewed, and suggestions on how to improve the implementation may be issued by the reviewers. 
+
+Once all the review suggestions are fixed, you will be allowed to merge your branch.
+Create a pull request even if your code is not ready, in order to let reviewers see it.
 
 To mark your merge request as not ready, its title must start with `Draft:` .
 By default the pull request will have as __title__ and __description__ the information of the last commit, *please change* it: put a meaningful title, a description if needed.
 
 In the description, add the line `Closes #id`, where id is the issue number that you are implementing: if you type the `#` character, GitHub will give you suggestions. This way, when your pull request is merged, your issue will be *automatically closed*.
-After creating the PR, even if the CI pipeline of actions succeeds you must not merge without having at least 2 reviews of your branch, hence **your code must be approved**.
+After creating the PR, even if the CI pipeline of actions succeeds you must not merge without having the code owners' approval, hence **your code must be approved**.
+
+### Code owners and Pull Requests
+*All* the code owners of the files modified by the pull requests are automatically added as reviewers. That is, if multiple files - owned by different users - are modified in the pull request, then all the relative code owners are asked for review. The approval of all the reviewers is needed to merge the pull request.
+
+Before opening a Pull Request, GitHub will show who's going to be the reviewer.
 
 ## Very Important
 Do not mess up 😉 if you are not sure, just ask on Telegram or to someone in person.
