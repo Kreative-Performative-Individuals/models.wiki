@@ -44,15 +44,6 @@ The pipeline is configured to run on two main events:
      - Sets up Python and installs Flake8.
      - Runs Flake8, verifying PEP8 compliance and flagging any deviations.
 
-### 5. Testing with Coverage
-   - **Purpose**: Executes unit tests and measures code coverage to ensure code quality and test completeness.
-   - **Tools Used**: [pytest](https://docs.pytest.org/) for testing and [coverage.py](https://github.com/nedbat/coveragepy) for coverage measurement.
-   - **Process**:
-     - Checks out the code and installs necessary dependencies.
-     - Runs `pytest` to execute tests and `coverage` to collect coverage data.
-     - Generates a coverage report, summarizing code coverage statistics.
-     - Uploads the coverage report to [Codecov](https://about.codecov.io/) for visibility and tracking (requires a Codecov token stored in GitHub Secrets).
-
 ---
 
 ## Summary
@@ -62,6 +53,5 @@ This CI pipeline enables consistent code quality checks, ensuring that code meet
  - Linting
  - Type-checking
  - Style
- - Testing 
 
 standards before merging into the main branch. Following this pipeline reduces the risk of introducing bugs, promotes high code quality, and maintains a clean, maintainable codebase.
