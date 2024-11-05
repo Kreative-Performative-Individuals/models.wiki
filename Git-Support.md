@@ -65,7 +65,7 @@ Therefore, modifications are subject to approval, and have to be agreed upon
 ## Pull Requests
 
 
-Every `feat/xxx` branch must be merged in `dev` with a pull request.
+Every `type/xxx` branch must be merged in `dev` with a pull request.
 
 For every ready pull request there will be a code review. Code will be reviewed, and suggestions on how to improve the implementation may be issued by the reviewers. 
 
